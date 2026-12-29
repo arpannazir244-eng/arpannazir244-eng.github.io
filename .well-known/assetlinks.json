@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.triotrend.fmsmobile",
+      "sha256_cert_fingerprints": [
+        "36:CD:AF:E8:46:5F:11:FB:10:A0:04:77:A8:F1:8E:1A:66:DE:9E:1C:C6:6A:D7:E6:EC:24:8B:BB:2A:90:64:2B",
+        "0F:11:30:81:6F:F5:F7:5F:37:E2:AB:1E:C7:C9:45:11:D7:FB:C0:A8:0A:97:85:6B:4A:EB:87:74:EB:CF:2B:33"
+      ]
+    }
+  }
+]
